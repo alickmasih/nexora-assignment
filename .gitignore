@@ -1,0 +1,20 @@
+node_modules/
+.env
+*.log
+.DS_Store
+dist/
+build/
+
+# Python
+backend/venv/
+**/__pycache__/
+**/*.pyc
+
+# SQLite DB
+backend/instance/*.db
+backend/ecom_cart.db
+
+# IDE/editor
+.vscode/
+.idea/
+Thumbs.db
